@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Расписание</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+
+<h1>Расписание колледжа</h1>
+
+<a href="/generate" class="generate">🔄 Перегенерировать</a>
+
+{% for course, groups in courses.items() %}
+<h2>{{ course }}</h2>
+
+<div class="groups">
+{% for group in groups %}
+<a href="/group/{{ group }}" class="btn">{{ group }}</a>
+{% endfor %}
+</div>
+
+{% endfor %}
+
+</div>
+</body>
+</html>

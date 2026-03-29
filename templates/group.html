@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ group }}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+
+<a href="/" class="back">← Назад</a>
+
+<h1>{{ group }}</h1>
+
+<div class="days">
+{% for day in schedule %}
+<button onclick="showDay('{{ day }}')">{{ day }}</button>
+{% endfor %}
+</div>
+
+{% for day, lessons in schedule.items() %}
+<div class="day" id="{{ day }}">
+<h2>{{ day }}</h2>
+
+{% for lesson in lessons %}
+<div class="lesson">{{ lesson }}</div>
+{% endfor %}
+
+</div>
+{% endfor %}
+
+</div>
+
+<script>
+function showDay(day){
+document.querySelectorAll('.day').forEach(d=>d.style.display='none');
+document.getElementById(day).style.display='block';
+}
+showDay("Пн");
+</script>
+
+</body>
+</html>

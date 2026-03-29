@@ -1,0 +1,71 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#667eea,#764ba2);
+color:white;
+}
+
+.container{
+width:90%;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+h1{
+margin:20px 0;
+}
+
+.generate{
+display:inline-block;
+padding:10px 20px;
+margin-bottom:20px;
+background:#ff6b6b;
+border-radius:25px;
+color:white;
+text-decoration:none;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+.groups{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
+
+.btn{
+background:linear-gradient(135deg,#42e695,#3bb2b8);
+padding:10px 20px;
+border-radius:25px;
+color:white;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.back{
+display:block;
+margin-bottom:10px;
+color:white;
+text-decoration:none;
+}
+
+.days button{
+margin:5px;
+padding:8px 12px;
+border:none;
+border-radius:20px;
+}
+
+.day{
+display:none;
+margin-top:20px;
+}
+
+.lesson{
+background:white;
+color:black;
+margin:5px;
+padding:10px;
+border-radius:15px;
+}
